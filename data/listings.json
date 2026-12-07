@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:00:56.413577+00:00",
+  "generated_at": "2026-12-07T12:00:47.238030+00:00",
   "uf_clp": 41364.17,
   "criteria": {
     "min_bedrooms": 4,
@@ -21,7 +21,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 3027628,
+      "price_clp": 3028131,
       "price_uf": 73.0,
       "bedrooms": 4,
       "bathrooms": 3,
@@ -43,9 +43,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 503
     },
     {
       "id": "toctoc_e91ba632bd8083052dccc06633d6550e10a149ad",
@@ -58,7 +58,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 3110576,
+      "price_clp": 3111093,
       "price_uf": 75.0,
       "bedrooms": 5,
       "bathrooms": 3,
@@ -80,9 +80,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 517
     },
     {
       "id": "toctoc_5837ff5b519643318a9dd65d9a291a096e89005f",
@@ -95,7 +95,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 3110576,
+      "price_clp": 3111093,
       "price_uf": 75.0,
       "bedrooms": 4,
       "bathrooms": 3,
@@ -117,9 +117,9 @@
       "parking_spaces": 2,
       "lot_m2": 448.0,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 517
     },
     {
       "id": "toctoc_445c3aa5e7b1761ec6d7bb2bbf250b6f8df3b6d8",
@@ -132,7 +132,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 3317948,
+      "price_clp": 3318499,
       "price_uf": 80.0,
       "bedrooms": 4,
       "bathrooms": 4,
@@ -154,9 +154,9 @@
       "parking_spaces": 2,
       "lot_m2": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 551
     },
     {
       "id": "toctoc_756554dbfb09ee90164235698b43ee55441c8bad",
@@ -169,7 +169,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 3317948,
+      "price_clp": 3318499,
       "price_uf": 80.0,
       "bedrooms": 4,
       "bathrooms": 4,
@@ -191,9 +191,9 @@
       "parking_spaces": 2,
       "lot_m2": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 551
     },
     {
       "id": "toctoc_9bb03ecaf4c107856622c490481b592fd49aabf4",
@@ -214,7 +214,7 @@
       "lat": -33.3147981,
       "lon": -70.548398,
       "coord_precision": "exact",
-      "published_ago": "Hace 12d",
+      "published_ago": "Hace 13d",
       "description_excerpt": "Se ofrece en arriendo esta casa ubicada en Lo Barnechea, sector Los Litres, una propiedad de dos pisos con excelente distribución y amplios espacios. La casa cuenta con una superficie total de 810 m de terreno y 230 m de superficie útil, construida el año 2000, con orientación suroriente que aprovecha muy bien la luz n...",
       "has_pool": false,
       "has_quincho": false,
@@ -228,7 +228,7 @@
       "parking_spaces": 3,
       "lot_m2": 810.0,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -265,7 +265,7 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -302,7 +302,7 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -339,7 +339,7 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -354,7 +354,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 3525320,
+      "price_clp": 3525905,
       "price_uf": 85.0,
       "bedrooms": 4,
       "bathrooms": 0,
@@ -376,9 +376,9 @@
       "parking_spaces": 2,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 585
     },
     {
       "id": "toctoc_8feecb2092d9220e9b467755d80768d0b8714b48",
@@ -391,7 +391,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 3525320,
+      "price_clp": 3525905,
       "price_uf": 85.0,
       "bedrooms": 5,
       "bathrooms": 4,
@@ -413,9 +413,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 585
     },
     {
       "id": "toctoc_b2c0d7dff62f422de168a69d33ed0e009ab89fba",
@@ -428,7 +428,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 3525905,
+      "price_clp": 3526492,
       "price_uf": 85.0,
       "bedrooms": 4,
       "bathrooms": 4,
@@ -436,7 +436,7 @@
       "lat": -33.3528607,
       "lon": -70.5446454,
       "coord_precision": "exact",
-      "published_ago": "Hace 146d",
+      "published_ago": "Hace 147d",
       "description_excerpt": "Hermosa casa de 3 pisos, en arriendo. La casa cuenta con 3 dormitorios, 3 baños, más pieza de servicio con baño completo. Al entrar te encontrarás con una hermosa entrada de arboles, luego tienes el living, baño de visitas, comedor, cocina separada, pieza de servicio con baño, logia y terraza. En el segundo piso encont...",
       "has_pool": false,
       "has_quincho": false,
@@ -450,9 +450,9 @@
       "parking_spaces": 3,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 585
+      "price_delta": 587
     },
     {
       "id": "toctoc_019302c414a1b4cec652d92758514d33712331b9",
@@ -465,7 +465,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 3525905,
+      "price_clp": 3526492,
       "price_uf": 85.0,
       "bedrooms": 6,
       "bathrooms": 5,
@@ -473,7 +473,7 @@
       "lat": -33.344614,
       "lon": -70.502543,
       "coord_precision": "exact",
-      "published_ago": "Hace 2d",
+      "published_ago": "Hace 3d",
       "description_excerpt": "Estupenda casa en condominio con gran vista panorámica, ubicada en sector tranquilo de La Dehesa. Cercana a colegios Mayflower, Nido de Águilas, Huelquén Montessori y jardines infantiles. Buena conectividad a Av. La Dehesa, Av. Las Condes y Costanera Norte. Cercana a comercio, supermercados, farmacias, bancos y restaur...",
       "has_pool": true,
       "has_quincho": true,
@@ -487,9 +487,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 585
+      "price_delta": 587
     },
     {
       "id": "toctoc_a527b9e4548fef0c12536463feaffda8fc96fa21",
@@ -524,7 +524,7 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -539,7 +539,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 3650349,
+      "price_clp": 3650956,
       "price_uf": 88.0,
       "bedrooms": 6,
       "bathrooms": 6,
@@ -547,7 +547,7 @@
       "lat": -33.3432556,
       "lon": -70.5020441,
       "coord_precision": "exact",
-      "published_ago": "Hace 13d",
+      "published_ago": "Hace 14d",
       "description_excerpt": "5d + 4b | b visitas | d + b ser.| quincho + terraza+ jardín | estar | 3 estacionamientos | 290/ 540 Casa mediterránea como nueva con preciosa vista, lindo jardín con terraza, quincho y piscina. En el primer piso, living y comedor separados, cocina ampliada con comedor de diario, lavadero interior, dormitorio y baño de ...",
       "has_pool": true,
       "has_quincho": true,
@@ -561,9 +561,9 @@
       "parking_spaces": 3,
       "lot_m2": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 606
+      "price_delta": 607
     },
     {
       "id": "toctoc_674073600746c87a068bed17cf70cecb9ac81406",
@@ -576,7 +576,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 3691217,
+      "price_clp": 3691830,
       "price_uf": 89.0,
       "bedrooms": 5,
       "bathrooms": 3,
@@ -598,9 +598,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 613
     },
     {
       "id": "toctoc_0e8af35a772412c681d9f0923f9d4dc003298e58",
@@ -635,7 +635,7 @@
       "parking_spaces": 5,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -650,7 +650,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 3940718,
+      "price_clp": 3941373,
       "price_uf": 95.0,
       "bedrooms": 5,
       "bathrooms": 5,
@@ -658,7 +658,7 @@
       "lat": -33.3330586,
       "lon": -70.506518,
       "coord_precision": "exact",
-      "published_ago": "Hace 437d",
+      "published_ago": "Hace 438d",
       "description_excerpt": "Moderna casa de estilo mediterráneo en exclusivo condominio de Valle Escondido ,hermoso entorno natural ,con doble acceso controlado y seguridad 24/7 . Muy cercano a colegio The Mayflower School , The International School Nido de Aguilas ,avenida la Dehesa y autopista Costanera Norte . CARACTERÍSTICAS Primer Piso: -Gra...",
       "has_pool": true,
       "has_quincho": false,
@@ -672,7 +672,7 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
       "price_delta": 655
     },
@@ -695,7 +695,7 @@
       "lat": -33.342019074659994,
       "lon": -70.49682156307665,
       "coord_precision": "exact",
-      "published_ago": "Hace 83d",
+      "published_ago": "Hace 84d",
       "description_excerpt": "MAGNOLIA PROPERTY ARRIENDA CASA CON INCREIBLE VISTA A VALLE ESCONDIDO - Ubicada en exclusivo sector de la comuna de Lo Barnechea, a pocos minutos de centros comerciales, supermercados, farmacias, colegios y servicios de salud. - Esta propiedad cuenta con 3 dormitorios y 4 baños, una gran sala de estar que podría conver...",
       "has_pool": true,
       "has_quincho": true,
@@ -709,7 +709,7 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -746,7 +746,7 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -761,7 +761,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 3982199,
+      "price_clp": 3982861,
       "price_uf": 96.0,
       "bedrooms": 4,
       "bathrooms": 4,
@@ -769,7 +769,7 @@
       "lat": -33.3428976,
       "lon": -70.4967745,
       "coord_precision": "exact",
-      "published_ago": "Hace 109d",
+      "published_ago": "Hace 110d",
       "description_excerpt": "Pocas propiedades en Lo Barnechea ofrecen una vista como esta: completamente despejada y panorámica hacia el Valle Escondido y la cordillera de Los Andes, disfrutable desde la terraza superior, el jardín y gran parte de la casa. Una oportunidad para vivir con esa vista todos los días, en uno de los sectores residencial...",
       "has_pool": true,
       "has_quincho": false,
@@ -783,9 +783,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 661
+      "price_delta": 662
     },
     {
       "id": "toctoc_058fd2a914f00862e3070a3254f9973266960c5b",
@@ -798,7 +798,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 4147435,
+      "price_clp": 4148124,
       "price_uf": 100.0,
       "bedrooms": 5,
       "bathrooms": 4,
@@ -820,9 +820,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 689
     },
     {
       "id": "toctoc_37efd1663ebfb1b5f8fb2df0bf3eb342dceb9245",
@@ -835,7 +835,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 4147435,
+      "price_clp": 4148124,
       "price_uf": 100.0,
       "bedrooms": 5,
       "bathrooms": 4,
@@ -857,9 +857,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 689
     },
     {
       "id": "toctoc_a90cb83ce1927452ce9dfb3ee79436c832149e05",
@@ -872,7 +872,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 4,
       "bathrooms": 5,
@@ -880,7 +880,7 @@
       "lat": -33.3302091,
       "lon": -70.5262084,
       "coord_precision": "exact",
-      "published_ago": "Hace 5d",
+      "published_ago": "Hace 6d",
       "description_excerpt": "Ubicada en condominio de Lo Barnechea, esta propiedad se encuentra en un entorno seguro y tranquilo, rodeada de áreas verdes. La zona ofrece una combinación ideal de vida urbana y naturaleza. El living y comedor se presentan amplios y luminosos, perfectos para recibir a sus invitados. La cocina, equipada con conexión p...",
       "has_pool": true,
       "has_quincho": true,
@@ -894,9 +894,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_eabf4b4f949c37895f246b576a8b292af9f552c6",
@@ -909,7 +909,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 5,
       "bathrooms": 4,
@@ -917,7 +917,7 @@
       "lat": -33.3138056,
       "lon": -70.5724801,
       "coord_precision": "exact",
-      "published_ago": "Hace 12d",
+      "published_ago": "Hace 13d",
       "description_excerpt": "Espectacular Casa Mediterránea de Arqtitectura Moderna y exelente calidad de constructiva. Enclavada en medio de la naturaleza, con vistas privilegiadas destaca por sus amplios y bien distribuidos espacios con una orientación Norponiente que favorece la luz natural todo el dia.Ubicada en un entorno tranquilo y familiar...",
       "has_pool": true,
       "has_quincho": true,
@@ -931,9 +931,9 @@
       "parking_spaces": 3,
       "lot_m2": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_3d21fbecf0fb1a2c5e65a24b7cf3c65b756f37cc",
@@ -946,7 +946,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 5,
       "bathrooms": 7,
@@ -954,7 +954,7 @@
       "lat": -33.34513099999999,
       "lon": -70.476426,
       "coord_precision": "exact",
-      "published_ago": "Hace 108d",
+      "published_ago": "Hace 109d",
       "description_excerpt": "IMPONENTE PROPIEDAD RODEADA DE NATURALEZA EN VENTA Y ARRIENDO EN EL ARRAYAN, en la comuna de Lo Barnechea, esta impresionante propiedad destaca por su amplitud, privacidad y privilegiada vista panorámica a la ciudad de Santiago, rodeada de naturaleza y tranquilidad. La propiedad cuenta con aproximadamente 1.000 m² cons...",
       "has_pool": true,
       "has_quincho": true,
@@ -968,9 +968,9 @@
       "parking_spaces": 4,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_1fead864f4b53c1ddfa8338d855c260e8917cd79",
@@ -983,7 +983,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 6,
       "bathrooms": 6,
@@ -991,7 +991,7 @@
       "lat": -33.3261669,
       "lon": -70.5466084,
       "coord_precision": "exact",
-      "published_ago": "Hace 13d",
+      "published_ago": "Hace 14d",
       "description_excerpt": "Excelente Ampliay Luminosa Casa en Condominio Ubicado: Cam. El Tucúquere//Santuario del Valle//Los Trapeneses Valor Arriendo: UF100 Valor Gastos Comunes: (opcion de pagarlos o no) Contactar - Si necesita y quiere respuesta instantanea: +5697-305-2406 Gran conectividad: Kennedy - Costanera Norte. 6 Dormitorio. 6 Baños. ...",
       "has_pool": false,
       "has_quincho": false,
@@ -1005,9 +1005,9 @@
       "parking_spaces": 4,
       "lot_m2": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_4b106c642815df910e9dda7a63d6b0d7a7423559",
@@ -1020,7 +1020,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 5,
       "bathrooms": 4,
@@ -1028,7 +1028,7 @@
       "lat": -33.316,
       "lon": -70.546,
       "coord_precision": "exact",
-      "published_ago": "Hace 37d",
+      "published_ago": "Hace 38d",
       "description_excerpt": "Código: PB51661 Casa estilo mediterráneo, con buenos accesos a Los Trapenses, cercano a Colegios Monte Tabor, Craighouse, Santiago College. No perimetral. Año de construcción: 2014 Orientación: Oriente Primer Piso: - Living - comedor separados con acceso a terraza techada. - Amplio dormitorio principal en suite con wal...",
       "has_pool": true,
       "has_quincho": true,
@@ -1042,9 +1042,9 @@
       "parking_spaces": 3,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_f7bde0b71dd225b18ee16efef4616dc55fcd1c89",
@@ -1057,7 +1057,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 5,
       "bathrooms": 3,
@@ -1065,7 +1065,7 @@
       "lat": -33.328,
       "lon": -70.548,
       "coord_precision": "exact",
-      "published_ago": "Hace 10d",
+      "published_ago": "Hace 11d",
       "description_excerpt": "Excelente casa en arriendo en Los Trapenses, con amplios espacios, jardín formado, quincho, con entrega inmediata Distribución Primer piso: Hall de entrada Baño de visita Gran living comedor con salida al jardín Amplia cocina con comedor de diario Dormitorio de servicio Logia Segundo piso: Dos dormitorios en suite con ...",
       "has_pool": true,
       "has_quincho": true,
@@ -1079,9 +1079,9 @@
       "parking_spaces": 4,
       "lot_m2": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_37cf38ff8a12a44f6e85fc33971f7676de74d7e7",
@@ -1094,7 +1094,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 6,
       "bathrooms": 6,
@@ -1102,7 +1102,7 @@
       "lat": -33.3376275,
       "lon": -70.5527176,
       "coord_precision": "exact",
-      "published_ago": "Hace 30d",
+      "published_ago": "Hace 31d",
       "description_excerpt": "5D + 4B | Baño de visitas | D+B servicio | Escritorio | Sala de estar | Terrazas | 3 estac. | Bodega | 341 m2 útiles aprox. | 939 m2 de terreno Casa de orientación nororiente en barrio tranquilo, con amplio jardín y piscina, cercano a colegios Everest y Santiago College. Primer Piso: Hall de entrada, escritorio o sala ...",
       "has_pool": true,
       "has_quincho": false,
@@ -1116,9 +1116,9 @@
       "parking_spaces": 3,
       "lot_m2": 939.0,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_f114f099ed2a5adf64f25a3b6da10e89d088ba46",
@@ -1131,7 +1131,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 4,
       "bathrooms": 4,
@@ -1139,7 +1139,7 @@
       "lat": -33.3363995,
       "lon": -70.5658933,
       "coord_precision": "exact",
-      "published_ago": "Hace 22d",
+      "published_ago": "Hace 23d",
       "description_excerpt": "MAGNOLIA PROPERTY VENDE INCREIBLE CASA MEDITERRANEA CON TODAS LAS COMODIDADES CERCANA A COLEGIOS. Casa estilo mediterráneo de 2 pisos, construido el año 2014, destaca por sus excelentes terminaciones y acabado perfecto de cada uno de sus espacios. Ubicada en Camino Gran Vista. Cercano al Colegio Everest, Colegio Santia...",
       "has_pool": true,
       "has_quincho": true,
@@ -1153,9 +1153,9 @@
       "parking_spaces": 2,
       "lot_m2": 1700.0,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_d896db5d28efb38d8e6dd6ee753aa7d2b99a21bb",
@@ -1168,7 +1168,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 5,
       "bathrooms": 7,
@@ -1176,7 +1176,7 @@
       "lat": -33.34513099999999,
       "lon": -70.476426,
       "coord_precision": "exact",
-      "published_ago": "Hace 19d",
+      "published_ago": "Hace 20d",
       "description_excerpt": "Código 84683 Impecable casa sólida con casa aparte para invitados, emplazada en gran terreno de 6.900m2 en el Condominio Las Hijuelas del Arrayan, con seguridad 24/7. Oportunidad de vivir rodeado de naturaleza con vista y entorno privilegiado, a solo 5 minutos de la plaza San Enrique y 7 minutos de la Autopista Costane...",
       "has_pool": true,
       "has_quincho": true,
@@ -1190,9 +1190,9 @@
       "parking_spaces": 2,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_748bb0d6467803b72f863b298d475130d5e185da",
@@ -1205,7 +1205,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4148124,
+      "price_clp": 4148814,
       "price_uf": 100.0,
       "bedrooms": 4,
       "bathrooms": 4,
@@ -1213,7 +1213,7 @@
       "lat": -33.33691,
       "lon": -70.56577,
       "coord_precision": "exact",
-      "published_ago": "Hace 19d",
+      "published_ago": "Hace 20d",
       "description_excerpt": "| 4 D | 4 B | Baño Visita | Servicios Completos | Sala de estar | 3 estacionamientos | Quincho | Jardín | Piscina | 270/1072 mts2 Excelente casa mediterránea a minutos de Los Trapenses. Primer Piso: Hall de entrada, living y comedor separados, comedor de diario, cocina equipada. Dormitorio y baño de servicio. Logia y a...",
       "has_pool": true,
       "has_quincho": true,
@@ -1227,9 +1227,9 @@
       "parking_spaces": 3,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 689
+      "price_delta": 690
     },
     {
       "id": "toctoc_2d9a93b076c6c124df2b3a4b96cbab7264028b18",
@@ -1250,7 +1250,7 @@
       "lat": -33.33786954,
       "lon": -70.53072454,
       "coord_precision": "exact",
-      "published_ago": "Hace 4d",
+      "published_ago": "Hace 5d",
       "description_excerpt": "***OPORTUNIDAD ARRIENDO EXCLUSIVA CASA EN SECTOR CLUB DE GOLF LOMAS LA DEHESA*** ¡¡¡DISPONIBILIDAD INMEDIATA PARA ARRENDAR!!! Contáctanos y agenda tu visita Hermosa casa de dos pisos ubicada en la exclusiva calle de Yerbas Buenas en el sector Club de Golf Lomas La Dehesa, cuenta con 6 dormitorios, 5 baños, amplio livin...",
       "has_pool": true,
       "has_quincho": false,
@@ -1264,7 +1264,7 @@
       "parking_spaces": 5,
       "lot_m2": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -1279,7 +1279,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4355530,
+      "price_clp": 4356255,
       "price_uf": 105.0,
       "bedrooms": 6,
       "bathrooms": 6,
@@ -1287,7 +1287,7 @@
       "lat": -33.3279081,
       "lon": -70.5476472,
       "coord_precision": "exact",
-      "published_ago": "Hace 53d",
+      "published_ago": "Hace 54d",
       "description_excerpt": "Amplia y luminosa casa en Santuario del Valle en Los Trapenses. Consta de living y comedor separados, ambos con salida a Terraza con lindo Jardín formado, Piscina y Quincho techado al costado de la piscina. Cocina full equipada y con comedor de diario, dormitorio y baño de servicio, logia, despensa y bodega. Suite prin...",
       "has_pool": true,
       "has_quincho": true,
@@ -1301,9 +1301,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 723
+      "price_delta": 725
     },
     {
       "id": "toctoc_e8b4e1d09a83f2ce0b762f15b224240d5db461b7",
@@ -1316,7 +1316,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4355530,
+      "price_clp": 4356255,
       "price_uf": 105.0,
       "bedrooms": 4,
       "bathrooms": 5,
@@ -1324,7 +1324,7 @@
       "lat": -33.3631389058098,
       "lon": -70.54092234160015,
       "coord_precision": "exact",
-      "published_ago": "Hace 67d",
+      "published_ago": "Hace 68d",
       "description_excerpt": "Casa en arriendo con excelentes espacios, iluminación natural y un diseño cómodo e independiente para toda la familia. Distribución e Interiores: Hall de entrada: Acogedora recepción que conecta fluidamente con los distintos sectores de la propiedad. Living y Comedor: Espacios independientes de gran tamaño, destacan po...",
       "has_pool": true,
       "has_quincho": false,
@@ -1338,9 +1338,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 723
+      "price_delta": 725
     },
     {
       "id": "toctoc_ba6f59d280dbca86848a6cd7fdb9f01e3285e338",
@@ -1353,7 +1353,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4355530,
+      "price_clp": 4356255,
       "price_uf": 105.0,
       "bedrooms": 6,
       "bathrooms": 5,
@@ -1361,7 +1361,7 @@
       "lat": -33.320035,
       "lon": -70.566543,
       "coord_precision": "exact",
-      "published_ago": "Hace 13d",
+      "published_ago": "Hace 14d",
       "description_excerpt": "CASA EN CONDOMINIO - LOS BRAVOS- LO BARNECHEA Valor mensual: UF 105 Ubicación: Los Bravos- Lo Barnechea Excelente casa en arriendo de lujo, en el Condominio Los Bravos, con dos pisos, patio exterior y piscina. Características Principales: 6 dormitorios y 4,5 baños Cocina independiente equipada Living-comedor Patio exte...",
       "has_pool": true,
       "has_quincho": true,
@@ -1375,9 +1375,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 723
+      "price_delta": 725
     },
     {
       "id": "toctoc_b4c4ac90928c9617f8d27777c6c461e6ea8e63c2",
@@ -1390,7 +1390,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 4437755,
+      "price_clp": 4438493,
       "price_uf": 107.0,
       "bedrooms": 6,
       "bathrooms": 4,
@@ -1412,9 +1412,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 738
     },
     {
       "id": "toctoc_ec761a628d9acc75520b9db251b62b4f7d2ce314",
@@ -1427,7 +1427,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 4437755,
+      "price_clp": 4438493,
       "price_uf": 107.0,
       "bedrooms": 6,
       "bathrooms": 6,
@@ -1449,9 +1449,9 @@
       "parking_spaces": 2,
       "lot_m2": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 738
     },
     {
       "id": "toctoc_ce7cbaa47e17f929cbef8ad1db3935158f3b41fd",
@@ -1486,7 +1486,7 @@
       "parking_spaces": 6,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "active",
       "price_delta": 0
     },
@@ -1501,7 +1501,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4562936,
+      "price_clp": 4563695,
       "price_uf": 110.0,
       "bedrooms": 6,
       "bathrooms": 5,
@@ -1509,7 +1509,7 @@
       "lat": -33.330365,
       "lon": -70.519995,
       "coord_precision": "exact",
-      "published_ago": "Hace 115d",
+      "published_ago": "Hace 116d",
       "description_excerpt": "Linda casa mediterránea en exclusivo condominio, barrio consolidado, cercana a colegios, clínicas y comercio. Primer piso: Entrada con doble altura y piso de piedra pizarra, gran living comedor separado, que aporta independencia y modernidad. Salida a terraza techada por el comedor y living, que aporta amplittud y mode...",
       "has_pool": true,
       "has_quincho": false,
@@ -1523,9 +1523,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 757
+      "price_delta": 759
     },
     {
       "id": "toctoc_fb6a590a5c3dc1cfb22503f7be790344d47525bb",
@@ -1538,7 +1538,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4562936,
+      "price_clp": 4563695,
       "price_uf": 110.0,
       "bedrooms": 5,
       "bathrooms": 4,
@@ -1546,7 +1546,7 @@
       "lat": -33.36659780000001,
       "lon": -70.52884379999999,
       "coord_precision": "exact",
-      "published_ago": "Hace 94d",
+      "published_ago": "Hace 95d",
       "description_excerpt": "| 4D - Principal en suite + 3B completos | Baño visita | Servicios Completos | 2 sala de estar | 2 estacionamientos | Terraza | Quincho | Jardín | Piscina | 220/514 mts | Nororiente. Moderna y luminosa casa en barrio tranquilo ubicada en Jardín de la Dehesa con excelente conectividad a la costanera norte, cercana al co...",
       "has_pool": true,
       "has_quincho": true,
@@ -1560,9 +1560,9 @@
       "parking_spaces": 2,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 757
+      "price_delta": 759
     },
     {
       "id": "toctoc_285b2f3e8f1115be94c250d8b7ef9984c027c713",
@@ -1575,7 +1575,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4562936,
+      "price_clp": 4563695,
       "price_uf": 110.0,
       "bedrooms": 4,
       "bathrooms": 4,
@@ -1583,7 +1583,7 @@
       "lat": -33.3166051,
       "lon": -70.5674009,
       "coord_precision": "exact",
-      "published_ago": "Hace 19d",
+      "published_ago": "Hace 20d",
       "description_excerpt": "Estupenda casa en Condominio Los Bravos. Hall de entrada living - comedor separados con salida a terrazas. 4 dormitorios, 2 en suite, 4 baños. Dormitorio ppal con escritorio. estar familiar. Amplia cocina equipada, comedor de diario, lavandería. Piscina, quincho. Termopanel, calefacción por radiadores, estacionamiento ...",
       "has_pool": true,
       "has_quincho": true,
@@ -1597,9 +1597,9 @@
       "parking_spaces": 3,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 757
+      "price_delta": 759
     },
     {
       "id": "toctoc_8cec27aafc30a90c0edbea58d5d94a04ae8f454d",
@@ -1612,7 +1612,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4562936,
+      "price_clp": 4563695,
       "price_uf": 110.0,
       "bedrooms": 5,
       "bathrooms": 5,
@@ -1620,7 +1620,7 @@
       "lat": -33.313982,
       "lon": -70.5453,
       "coord_precision": "exact",
-      "published_ago": "Hace 23d",
+      "published_ago": "Hace 24d",
       "description_excerpt": "EXCLUSIVA CASA MEDITERRÁNEA EN ARRIENDO – LOS TRAPENSES Elegancia, amplitud, seguridad y calidad de vida en un exclusivo condominio Espectacular casa de estilo mediterráneo, ubicada en uno de los sectores residenciales más cotizados de Los Trapenses, dentro de un exclusivo condominio con estrictos sistemas de control d...",
       "has_pool": true,
       "has_quincho": true,
@@ -1634,9 +1634,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 757
+      "price_delta": 759
     },
     {
       "id": "toctoc_2d18f87154b33853cab2d84ed0b7d674b85ba931",
@@ -1649,7 +1649,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 4769550,
+      "price_clp": 4770343,
       "price_uf": 115.0,
       "bedrooms": 5,
       "bathrooms": 5,
@@ -1671,9 +1671,9 @@
       "parking_spaces": 6,
       "lot_m2": 1050.0,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 793
     },
     {
       "id": "toctoc_d77f40dd9f3e978a21f7e8dc7b55da0905e2bf75",
@@ -1686,7 +1686,7 @@
       "address": "Las Condes, Santiago",
       "zone": "alto_las_condes",
       "zone_label": "Alto Las Condes / Las Condes",
-      "price_clp": 4769550,
+      "price_clp": 4770343,
       "price_uf": 115.0,
       "bedrooms": 5,
       "bathrooms": 4,
@@ -1708,9 +1708,9 @@
       "parking_spaces": 6,
       "lot_m2": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-06",
-      "status": "active",
-      "price_delta": 0
+      "last_seen": "2026-12-07",
+      "status": "price_up",
+      "price_delta": 793
     },
     {
       "id": "toctoc_5768b28a4bd6ba1747553f809691d5d0818e71da",
@@ -1723,7 +1723,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4977749,
+      "price_clp": 4978577,
       "price_uf": 120.0,
       "bedrooms": 4,
       "bathrooms": 4,
@@ -1731,7 +1731,7 @@
       "lat": -33.3431782,
       "lon": -70.5237963,
       "coord_precision": "exact",
-      "published_ago": "Hace 207d",
+      "published_ago": "Hace 208d",
       "description_excerpt": "Se arrienda espectacular casa de un piso en Golf Las Lomas, comuna de Lo Barnechea, con una amplia distribución de 3 dormitorios y 2 baños, baño de visita, pieza de servicio. Con una superficie total de 350 m2 construidos en un terreno de 1.568 m2, lindo jardín con quincho cerrado. La casa cuenta con una orientación No...",
       "has_pool": false,
       "has_quincho": true,
@@ -1745,9 +1745,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 827
+      "price_delta": 828
     },
     {
       "id": "toctoc_7d456177129b7cba943d4ffe7e85125c92795c91",
@@ -1760,7 +1760,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4977749,
+      "price_clp": 4978577,
       "price_uf": 120.0,
       "bedrooms": 4,
       "bathrooms": 5,
@@ -1768,7 +1768,7 @@
       "lat": -33.3432173,
       "lon": -70.5233284,
       "coord_precision": "exact",
-      "published_ago": "Hace 60d",
+      "published_ago": "Hace 61d",
       "description_excerpt": "Casa en condominio Las Lomas, esta casa destaca por sus amplios espacios interiores y entorno natural inigualable. 3 dormitorios, mas dormitorio de servicio completo, 3 baños. Living y comedor de gran tamaño, luminosos. Cocina moderna, equipada. Jardín, terraza techada, piscina y quincho con cocina y baño. Condominio c...",
       "has_pool": true,
       "has_quincho": true,
@@ -1782,9 +1782,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 827
+      "price_delta": 828
     },
     {
       "id": "toctoc_a4ad22ecd897325ffd0b543fcd136dbaf35eef93",
@@ -1797,7 +1797,7 @@
       "address": "Lo Barnechea, Santiago",
       "zone": "la_dehesa",
       "zone_label": "La Dehesa / Lo Barnechea",
-      "price_clp": 4977749,
+      "price_clp": 4978577,
       "price_uf": 120.0,
       "bedrooms": 4,
       "bathrooms": 3,
@@ -1805,7 +1805,7 @@
       "lat": 0.0,
       "lon": 0.0,
       "coord_precision": "sector",
-      "published_ago": "Hace 12d",
+      "published_ago": "Hace 13d",
       "description_excerpt": "Código: 85.161 Casa en arriendo de 4 dormitorios, en condominio Los Litres no perimetral. Primer piso: - Hall de entrada. - Living y comedor separados con salida a terraza. - Baño de visitas. - Escritorio. - Dormitorio principal en suite con walk in closet. Área de servicios: - Cocina con comedor de diario. - Logia cer...",
       "has_pool": true,
       "has_quincho": true,
@@ -1819,9 +1819,9 @@
       "parking_spaces": null,
       "lot_m2": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "price_up",
-      "price_delta": 827
+      "price_delta": 828
     }
   ]
 }
